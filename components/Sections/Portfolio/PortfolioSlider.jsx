@@ -8,6 +8,16 @@ import 'swiper/css/pagination';
 
 const portfolioItems = [
   {
+    image: '/img/streamNest-project.avif', // Put your images here in /public/images
+    title: 'StreamNest Web App',
+    link: 'https://stream-nest-five.vercel.app/',
+  },
+  {
+    image: '/img/anonymous-project.avif', // Put your images here in /public/images
+    title: 'Anonymous Message Web App',
+    link: 'https://anonymous-message-hazel.vercel.app/',
+  },
+  {
     image: '/img/gym-project.avif', // Put your images here in /public/images
     title: 'Gym Web App',
     link: 'https://gym-web-henilkorats-projects.vercel.app/',
